@@ -23,6 +23,7 @@ spec:
         - application: memu-data
           namespace: fugl-fonix
         - application: reops-innblikk-frontend
+        - application: reops-innblikk-frontend-test
     outbound:
       external:
         - host: api.siteimprove.com
