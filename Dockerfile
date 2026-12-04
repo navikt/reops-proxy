@@ -8,7 +8,7 @@ RUN mkdir -p "$PNPM_HOME" && chown -R node:node "$PNPM_HOME"
 USER node
 WORKDIR /app
 
-COPY --chown=node:node package.json pnpm-lock.yaml ./
+COPY --chown=node:node package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN --mount=type=cache,id=pnpm,target=/pnpm/store,uid=65532 \
     pnpm install --prod --frozen-lockfile
 
