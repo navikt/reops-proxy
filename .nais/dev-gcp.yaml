@@ -36,8 +36,6 @@ spec:
   ingresses:
     - https://reops-proxy.intern.dev.nav.no
     - https://reops-proxy.ansatt.dev.nav.no
-    # Public, no platform auth gate — server-to-server only, token-gated by bigquery.js.
-    - https://reops-proxy.ekstern.dev.nav.no
   liveness:
     path: /isAlive
     initialDelay: 20
